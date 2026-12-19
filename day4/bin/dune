@@ -1,0 +1,4 @@
+(executable
+ (public_name day4_try2)
+ (name main)
+ (libraries day4_try2))
